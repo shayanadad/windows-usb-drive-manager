@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+drive_manager.log
+.env
